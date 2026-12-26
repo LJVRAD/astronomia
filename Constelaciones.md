@@ -7,5 +7,5 @@ Una constelación es un grupo de estrellas visibles desde la Tierra, que forman 
 
 ## Segunda pregunta
 
-¿Cuáles son las constelaciones maás conocidas?
+¿Cuáles son las constelaciones más conocidas?
 Osa Mayor, Osa Menor, Orión, Tauro, Casiopea.
