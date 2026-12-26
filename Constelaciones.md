@@ -4,3 +4,8 @@
 ¿Qué es una constelación?
 
 Una constelación es un grupo de estrellas visibles desde la Tierra, que forman patrones imaginarios según la perspectiva humana. 
+
+## Segunda pregunta
+
+¿Cuáles son las constelaciones maás conocidas?
+Osa Mayor, Osa Menor, Orión, Tauro, Casiopea.
